@@ -1,0 +1,27 @@
+{
+  "name": "sanctionpulse-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key US Treasury OFAC SDN crypto wallet & entity sanctions screening, batch AML gate, and signed compliance attestation via Base USDC x402 & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "sanctionpulse-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "ofac",
+    "sanctions",
+    "aml",
+    "compliance",
+    "kyb",
+    "wallet-screening",
+    "base-usdc",
+    "mcp",
+    "x402",
+    "ai-agent"
+  ],
+  "license": "MIT"
+}
