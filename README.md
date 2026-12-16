@@ -1,5 +1,7 @@
 # SanctionPulse x402 · 链上制裁合规筛查
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-sanctionpulse-x402-a0f37d05/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-sanctionpulse-x402-a0f37d05)
+
 Zero-API-key US Treasury OFAC SDN crypto wallet & entity sanctions screening, 25-target batch AML check, and SHA-256 pre-transfer compliance attestation via Base Mainnet USDC x402 and MCP.
 
 ## Links
